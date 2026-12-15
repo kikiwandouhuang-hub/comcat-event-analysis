@@ -1,0 +1,17 @@
+model,kind,feature,importance,rk
+gbt,tree_importance,depth,0.6879768763481559,1
+gbt,tree_importance,hour_cos,0.06363308297292003,2
+gbt,tree_importance,depth_error,0.04904940251624577,3
+gbt,tree_importance,mt_md,0.031732690693975614,4
+gbt,tree_importance,mag,0.02924587023191374,5
+gbt,tree_importance,rms,0.028120509050657917,6
+gbt,tree_importance,dmin,0.022197159067920705,7
+gbt,tree_importance,is_daytime,0.018142711680486076,8
+gbt,tree_importance,is_weekend,0.01315556696806957,9
+gbt,tree_importance,horizontal_error,0.011849312845103184,10
+gbt,tree_importance,nst,0.011640366207758828,11
+gbt,tree_importance,mag_nst,0.010425269533067364,12
+gbt,tree_importance,gap,0.010306898461704964,13
+gbt,tree_importance,hour_sin,0.006438682024237007,14
+gbt,tree_importance,mt_mc,0.003870152770522567,15
+gbt,tree_importance,mt_ml,0.002215448627260975,16

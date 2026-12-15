@@ -1,0 +1,8 @@
+test_monthly_counts (test_snapshot.SnapshotTests.test_monthly_counts) ... ok
+test_replay_scores (test_snapshot.SnapshotTests.test_replay_scores) ... ok
+test_spatial_validation (test_snapshot.SnapshotTests.test_spatial_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

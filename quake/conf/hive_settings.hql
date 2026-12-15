@@ -1,0 +1,15 @@
+SET hive.execution.engine=mr;
+SET mapreduce.framework.name=local;
+SET hive.strict.managed.tables=false;
+SET hive.create.as.acid=false;
+SET hive.stats.autogather=false;
+SET hive.exec.parallel=false;
+SET hive.support.concurrency=false;
+SET hive.txn.manager=org.apache.hadoop.hive.ql.lockmgr.DummyTxnManager;
+SET hive.vectorized.execution.enabled=false;
+SET hive.auto.convert.join=false;
+SET hive.exec.mode.local.auto=false;
+SET hive.exec.submitviachild=false;
+SET mapreduce.task.io.sort.mb=64;
+SET hive.exec.reducers.max=8;
+SET hive.mapred.mode=nonstrict;

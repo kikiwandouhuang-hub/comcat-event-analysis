@@ -1,0 +1,27 @@
+event_type,type_group,cnt,pct
+earthquake,earthquake,3411761,97.7676
+quarry blast,blast,30410,0.8714
+explosion,blast,25373,0.7271
+ice quake,other,16508,0.4731
+mining explosion,blast,2976,0.0853
+other event,other,1935,0.0554
+chemical explosion,blast,233,0.0067
+rock burst,other,154,0.0044
+sonic boom,other,87,0.0025
+volcanic eruption,other,74,0.0021
+landslide,other,61,0.0017
+mine collapse,other,22,0.0006
+quarry,other,15,0.0004
+experimental explosion,blast,14,0.0004
+not reported,other,12,0.0003
+nuclear explosion,other,6,0.0002
+building collapse,other,5,0.0001
+meteorite,other,3,0.0001
+rockslide,other,3,0.0001
+accidental explosion,blast,2,0.0001
+acoustic noise,other,2,0.0001
+snow avalanche,other,2,0.0001
+sonicboom,other,2,0.0001
+rock slide,other,1,0.0
+collapse,other,1,0.0
+induced or triggered event,other,1,0.0

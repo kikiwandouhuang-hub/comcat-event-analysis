@@ -1,0 +1,7 @@
+FROM eclipse-temurin:8-jdk
+COPY apache-flume-1.11.0-bin.tar.gz /tmp/flume.tar.gz
+RUN mkdir -p /opt/flume && tar -xzf /tmp/flume.tar.gz -C /opt/flume --strip-components=1 && rm /tmp/flume.tar.gz
+ENV FLUME_HOME=/opt/flume
+ENV PATH=/opt/flume/bin:$PATH
+WORKDIR /work
+CMD ["sleep", "infinity"]

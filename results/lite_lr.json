@@ -1,0 +1,28 @@
+{
+  "features": [
+    "hour_sin",
+    "hour_cos",
+    "is_daytime",
+    "is_weekend",
+    "depth",
+    "mag"
+  ],
+  "impute": {
+    "depth": 9.5,
+    "mag": 1.47
+  },
+  "coef": [
+    -0.42173592202087606,
+    -2.5234249608888693,
+    0.38980914005449385,
+    -1.3334684793527938,
+    -0.9662997336726211,
+    0.8292102030727486
+  ],
+  "intercept": -2.1675964335224123,
+  "beta": 0.10902660653386928,
+  "train_rows": 351681,
+  "holdout_auc_roc": 0.9833,
+  "holdout_auc_pr": 0.6417,
+  "note": "p = sigmoid(intercept + sum(coef*x)); p_cal = beta*p/(beta*p+1-p)"
+}

@@ -1,0 +1,17 @@
+.idea/
+target/
+__pycache__/
+*.pyc
+.DS_Store
+.env*
+private/
+logs/
+*.log
+stage/
+input/
+lib/
+.venv/
+monthly_audit.csv
+!results/monthly_audit.csv
+*.docx
+*.rar
